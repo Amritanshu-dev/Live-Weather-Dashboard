@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyPulse — Live Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="dashboard">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="dot"></span>
+        <h1>SkyPulse</h1>
+      </div>
+
+      <form id="search-form" class="search-box" novalidate>
+        <input 
+          type="text" 
+          id="city-input" 
+          placeholder="Search city (e.g., Chennai, Tokyo, London)..." 
+          autocomplete="off"
+        >
+        <button type="submit" id="search-btn">Search</button>
+      </form>
+    </header>
+
+    <!-- Status / Validation / Error Banner -->
+    <div id="status-banner" class="status-banner hidden" role="alert"></div>
+
+    <!-- Main Weather Display (Injected Dynamically) -->
+    <section id="weather-content" class="weather-content">
+      <!-- Current Weather Card -->
+      <article class="current-card" id="current-weather">
+        <div class="skeleton-text">Loading weather data...</div>
+      </article>
+
+      <!-- 5-Day Forecast Section -->
+      <section class="forecast-section">
+        <h2 class="section-heading">5-Day Forecast</h2>
+        <div class="forecast-grid" id="forecast-grid"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
